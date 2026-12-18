@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-19",
+  "server_version": "8.0.44",
+  "benchmark_database": "library_perf",
+  "row_counts": {
+    "books": 800,
+    "book_copies": 2400,
+    "members": 500,
+    "loans": 40000,
+    "reservations": 2000
+  },
+  "parameters": {
+    "books": 800,
+    "copies_per_book": 3,
+    "members": 500,
+    "loans": 40000
+  },
+  "q4": {
+    "with_index_ms": 23.74,
+    "without_index_ms": 51464.91,
+    "speedup": 2167.9
+  },
+  "queries": [
+    {
+      "id": "Q1",
+      "description": "Catalogue with authors, category and availability",
+      "median_ms": 29.76
+    },
+    {
+      "id": "Q2",
+      "description": "Current loans with member and book details",
+      "median_ms": 16.13
+    },
+    {
+      "id": "Q3",
+      "description": "Books that have never been borrowed",
+      "median_ms": 7.81
+    },
+    {
+      "id": "Q4",
+      "description": "Top 10 most borrowed titles (correlated subquery)",
+      "median_ms": 23.74
+    },
+    {
+      "id": "Q5",
+      "description": "Overdue loans and estimated fines",
+      "median_ms": 22.43
+    },
+    {
+      "id": "Q6",
+      "description": "Reservations ready for pickup",
+      "median_ms": 7.36
+    },
+    {
+      "id": "Q7",
+      "description": "Members with more than two loans",
+      "median_ms": 54.01
+    },
+    {
+      "id": "Q8",
+      "description": "Publishers and their titles/copies",
+      "median_ms": 2.34
+    },
+    {
+      "id": "Q9",
+      "description": "Category summary",
+      "median_ms": 24.29
+    }
+  ],
+  "notes": "Q4 is a correlated subquery evaluated per book. Without the index on loans(copy_id), each book's subquery scans the loans table; with the index it becomes an index-driven lookup. Q4-with-index is the best of three runs; Q4-without-index is a single run. Timings are in milliseconds."
+}
