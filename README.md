@@ -113,10 +113,11 @@ results are in `performance/results.json`.
 
 ## Submission checklist
 
-- [ ] Replace `YOUR-USERNAME` in the report and this README with the actual GitHub account.
+- [x] GitHub account: `mouradi19`; repository: `library-management-db`.
+- [ ] Confirm the repository is public and the link works in a private/incognito window.
 - [ ] Create the public GitHub repository `library-management-db` and push this folder.
 - [ ] Confirm the repository link works in a private/incognito window.
-- [ ] Replace the GitHub URL in Section 3 and in Section 5.2 of the report.
+- [x] GitHub URL is set to `https://github.com/mouradi19/library-management-db` in the report and README.
 - [ ] Re-save the report and export a PDF if the instructor accepts one.
 - [ ] Email the `.docx` to `202512491206@nuist.edu.cn` with name, student IDs, class and the
       GitHub link in the body; keep the sent copy.
@@ -131,5 +132,5 @@ results are in `performance/results.json`.
   verified by dropping `library_db` and re-importing the dump: 10 tables, 3 views, 3 triggers,
   2 procedures, 22 books, 32 copies, 60 loans and 12 reservations.
 - The benchmark uses a separate `library_perf` schema so the sample `library_db` is not changed.
-- The report contains a placeholder GitHub URL (`YOUR-USERNAME`) because the repository account
-  must be supplied by the team. Replace it before submission.
+- The report uses `https://github.com/mouradi19/library-management-db`. The repository still
+  needs to be created under that account and pushed before the link is live.

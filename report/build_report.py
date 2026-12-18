@@ -260,7 +260,7 @@ cover_rows = [
     ["Major", "Computer Science and Technology"],
     ["Submission date", "19 December 2026"],
     ["Submission mode", "Electronic .docx by email to 202512491206@nuist.edu.cn; printed copy to the class monitor"],
-    ["GitHub repository", "https://github.com/YOUR-USERNAME/library-management-db"],
+    ["GitHub repository", "https://github.com/mouradi19/library-management-db"],
 ]
 table = doc.add_table(rows=0, cols=2)
 table.style = "Table Grid"
@@ -571,7 +571,7 @@ para(doc, "This section describes the concrete application case: a library manag
           "a small campus library. The design documents, SQL scripts, sample data, benchmark code "
           "and this report are stored in the project's GitHub repository. The repository URL used "
           "in the submitted report should be the public address of the team's repository, for "
-          "example https://github.com/YOUR-USERNAME/library-management-db. The repository is meant "
+          "example https://github.com/mouradi19/library-management-db. The repository is meant "
           "to let the instructor and other readers download the schema, inspect the data, run the "
           "benchmark and verify the claims in this report without asking the team for files.",
      align=WD_ALIGN_PARAGRAPH.JUSTIFY)
@@ -1090,7 +1090,7 @@ para(doc, "The team produced a reproducible SQL implementation (schema, sample d
           "of a many-to-many author relationship, transactional loan history, trigger-based status "
           "consistency, procedure-based validation and index-driven performance tuning. The design "
           "documents and code are stored in the GitHub repository "
-          "https://github.com/YOUR-USERNAME/library-management-db, which also contains the final "
+          "https://github.com/mouradi19/library-management-db, which also contains the final "
           "report and the database dump.",
      align=WD_ALIGN_PARAGRAPH.JUSTIFY)
 
