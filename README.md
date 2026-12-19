@@ -122,7 +122,7 @@ report all use the numbers from the run stored in `performance/results.json`.
 - [x] GitHub URL is included in the report (cover table and Sections 3 and 5) and in this README.
 - [x] Report rebuilt with the 20 December 2026 submission date; `.docx` and `.pdf` are current.
 - [x] Database dump restored into a clean MySQL 8.0.44 instance and the SQL scripts re-run.
-- [ ] Partner accepts the GitHub invitation.
+- [x] Partner `moaminne` is a collaborator on the repository (write access, invitation accepted).
 - [ ] Email the `.docx` to `202512491206@nuist.edu.cn` with names, student IDs, class and the
       GitHub link in the body; keep the sent copy (draft: `report/SUBMISSION_EMAIL.md`).
 - [ ] Print the report, staple it, and hand it to the class monitor for Room 509, Building 3,
