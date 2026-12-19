@@ -111,20 +111,22 @@ port 3306 and a password set during setup. Adjust the connection settings if you
 Q4 is about **2,168× slower** without the index on `loans(copy_id)`. The full machine-readable
 results are in `performance/results.json`.
 
+Timings vary from run to run on the same machine (a repeat run gave 23.37 ms for Q4 with the
+index and 64,784.97 ms without it, a speedup of about 2,772×). The table, the figures and the
+report all use the numbers from the run stored in `performance/results.json`.
+
 ## Submission checklist
 
-- [x] GitHub account: `mouradi19`; repository: `library-management-db`.
-- [ ] Confirm the repository is public and the link works in a private/incognito window.
-- [ ] Create the public GitHub repository `library-management-db` and push this folder.
-- [ ] Confirm the repository link works in a private/incognito window.
-- [x] GitHub URL is set to `https://github.com/mouradi19/library-management-db` in the report and README.
-- [ ] Re-save the report and export a PDF if the instructor accepts one.
-- [ ] Email the `.docx` to `202512491206@nuist.edu.cn` with name, student IDs, class and the
-      GitHub link in the body; keep the sent copy.
+- [x] Repository created and pushed: <https://github.com/mouradi19/library-management-db> (public).
+- [x] Partner `moaminne` invited as a collaborator with write access.
+- [x] GitHub URL is included in the report (cover table and Sections 3 and 5) and in this README.
+- [x] Report rebuilt with the 20 December 2026 submission date; `.docx` and `.pdf` are current.
+- [x] Database dump restored into a clean MySQL 8.0.44 instance and the SQL scripts re-run.
+- [ ] Partner accepts the GitHub invitation.
+- [ ] Email the `.docx` to `202512491206@nuist.edu.cn` with names, student IDs, class and the
+      GitHub link in the body; keep the sent copy (draft: `report/SUBMISSION_EMAIL.md`).
 - [ ] Print the report, staple it, and hand it to the class monitor for Room 509, Building 3,
-      Meteor Valley.
-- [ ] Confirm the exact deadline with the instructor/teacher (the guide says next Wednesday,
-      likely 23 December 2026).
+      Meteor Valley (deadline: next Wednesday, 23 December 2026).
 
 ## Notes
 
@@ -132,5 +134,5 @@ results are in `performance/results.json`.
   verified by dropping `library_db` and re-importing the dump: 10 tables, 3 views, 3 triggers,
   2 procedures, 22 books, 32 copies, 60 loans and 12 reservations.
 - The benchmark uses a separate `library_perf` schema so the sample `library_db` is not changed.
-- The report uses `https://github.com/mouradi19/library-management-db`. The repository still
-  needs to be created under that account and pushed before the link is live.
+- The repository is public at `https://github.com/mouradi19/library-management-db`, and the
+  report uses that URL.
