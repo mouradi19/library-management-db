@@ -293,11 +293,11 @@ page_break(doc)
 # =====================================================================
 for _ in range(6):
     para(doc, "", space_after=0)
-para(doc, "Database Fundamentals & Systems", size=14, bold=True,
-     align=WD_ALIGN_PARAGRAPH.CENTER, space_after=6)
-para(doc, "Course Report", size=18, bold=True,
+para(doc, "Database Fundamentals & Systems", size=12, bold=True,
+     align=WD_ALIGN_PARAGRAPH.CENTER, space_after=4)
+para(doc, "Course Report", size=12, bold=True,
      align=WD_ALIGN_PARAGRAPH.CENTER, space_after=18)
-para(doc, "Library Management System", size=22, bold=True,
+para(doc, "Library Management System", size=16, bold=True,
      align=WD_ALIGN_PARAGRAPH.CENTER, space_after=4)
 para(doc, "Design, Implementation and Performance Analysis", size=13, italic=True,
      align=WD_ALIGN_PARAGRAPH.CENTER, space_after=30)
@@ -364,7 +364,7 @@ set_run(run, size=16, bold=True)
 outline = [
     ("1", "Introduction", "5"),
     ("1.1", "Database development", "5"),
-    ("1.2", "Database system development", "6"),
+    ("1.2", "Database system development", "5"),
     ("1.3", "Frontier research of databases", "6"),
     ("2", "Database applications", "6"),
     ("2.1", "Library management as a database application", "6"),
@@ -379,15 +379,15 @@ outline = [
     ("3.6", "Integrity, security and maintenance", "13"),
     ("4", "Performance analysis of the database", "14"),
     ("4.1", "Environment and methodology", "14"),
-    ("4.2", "Benchmark results", "15"),
-    ("4.3", "Why Q4 got slower", "16"),
-    ("4.4", "Indexing and optimization", "17"),
-    ("4.5", "Limitations and further work", "18"),
-    ("5", "Conclusions", "18"),
-    ("5.1", "Summary", "18"),
-    ("5.2", "Contributions", "19"),
-    ("5.3", "Future work", "19"),
-    ("5.4", "Team", "19"),
+    ("4.2", "Benchmark results", "14"),
+    ("4.3", "Why Q4 got slower", "15"),
+    ("4.4", "Indexing and optimization", "16"),
+    ("4.5", "Limitations and further work", "17"),
+    ("5", "Conclusions", "17"),
+    ("5.1", "Summary", "17"),
+    ("5.2", "Contributions", "18"),
+    ("5.3", "Future work", "18"),
+    ("5.4", "Team", "18"),
     ("", "References", "19"),
 ]
 for num, title, page in outline:
@@ -400,11 +400,6 @@ for num, title, page in outline:
     set_run(run, size=12, bold=bool(num and "." not in num))
     tab_run = p.add_run(f"  {page}")
     set_run(tab_run, size=12)
-
-para(doc, "", space_after=6)
-para(doc, "Note: page numbers are provided for the printed copy. The electronic .docx can be "
-          "refreshed with References → Table of Contents if an automatic field is preferred.",
-     size=10, italic=True, space_after=0)
 
 page_break(doc)
 
@@ -430,7 +425,7 @@ para(doc, "Database technology has moved from flat files and tape archives to ce
           "relational systems, then to object-oriented, object-relational, NoSQL and cloud "
           "databases. Early file-based systems stored each application in its own file, which "
           "led to data redundancy, inconsistency and difficult maintenance. The relational model, "
-          "introduced by E. F. Codd in 1970, described data as relations (tables) with values "
+          "introduced by E. F. Codd (1970), described data as relations (tables) with values "
           "drawn from domains and operations expressed in a declarative language. This idea made "
           "it possible to separate logical data structures from physical storage and to ask "
           "questions in a high-level language such as SQL rather than writing procedural loops.",
@@ -469,7 +464,8 @@ para(doc, "Developing a database system follows a lifecycle. Requirements analys
           "Testing checks correctness, constraints and performance, and operations cover backup, "
           "recovery, monitoring and change management. The project in this report follows this "
           "lifecycle on a small scale: a requirements list, an ER diagram, a ten-table schema, "
-          "sample data, views, triggers, procedures, nine queries and a benchmark.",
+          "sample data, views, triggers, procedures, nine queries and a benchmark (Elmasri & "
+          "Navathe, 2017; Silberschatz et al., 2019).",
      align=WD_ALIGN_PARAGRAPH.JUSTIFY)
 
 h2(doc, "1.3 Frontier research of databases")
@@ -552,7 +548,7 @@ para(doc, "The relational model was chosen for four reasons. First, it provides 
           "transactions and concurrency, which are essential for a shared library. Fourth, SQL is "
           "a standard language with a large ecosystem of tools, drivers and educational material. "
           "The project therefore uses MySQL 8.0, a relational DBMS, and demonstrates the design "
-          "with SQL scripts and a benchmark.",
+          "with SQL scripts and a benchmark (Connolly & Begg, 2015).",
      align=WD_ALIGN_PARAGRAPH.JUSTIFY)
 
 para(doc, "The choice does not mean that relational databases are always best. A system with "
@@ -569,10 +565,9 @@ h1(doc, "3. Specific application case: the Library Management System")
 
 para(doc, "This section describes the concrete application case: a library management system for "
           "a small campus library. The design documents, SQL scripts, sample data, benchmark code "
-          "and this report are stored in the project's GitHub repository. The repository URL used "
-          "in the submitted report should be the public address of the team's repository, for "
-          "example https://github.com/mouradi19/library-management-db. The repository is meant "
-          "to let the instructor and other readers download the schema, inspect the data, run the "
+          "and this report are stored in the project's public GitHub repository at "
+          "https://github.com/mouradi19/library-management-db. The repository lets "
+          "the instructor and other readers download the schema, inspect the data, run the "
           "benchmark and verify the claims in this report without asking the team for files.",
      align=WD_ALIGN_PARAGRAPH.JUSTIFY)
 
@@ -858,7 +853,8 @@ para(doc, "Security and maintenance are also part of the design. The database us
           "mysqldump or physical backups, tested restores, monitoring and schema version control are "
           "standard maintenance tasks. The GitHub repository keeps the SQL scripts and the report in "
           "version control, which makes it possible to see what changed and to reproduce the "
-          "environment.",
+          "environment. The MySQL 8.0 reference manual documents the exact syntax of the "
+          "constraints, triggers and procedures used here (Oracle Corporation, 2024).",
      align=WD_ALIGN_PARAGRAPH.JUSTIFY)
 
 para(doc, "The benchmark uses a separate library_perf schema so that the sample data in library_db "
@@ -998,7 +994,8 @@ para(doc, "The schema includes several indexes. The most important for this benc
           "schema also has idx_loans_member on loans(member_id), idx_loans_due on loans(due_date), "
           "idx_copies_status on book_copies(status, book_id) and idx_books_title on books(title). "
           "These indexes support common access paths: member loan history, overdue searches, "
-          "availability counts and catalogue title searches.",
+          "availability counts and catalogue title searches. Indexes were added only where a "
+          "measured or expected access path justified them (Power, 2013; Karwin, 2010).",
      align=WD_ALIGN_PARAGRAPH.JUSTIFY)
 
 make_table(
