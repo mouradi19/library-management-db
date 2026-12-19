@@ -258,7 +258,7 @@ cover_rows = [
     ["Project title", "Library Management System: relational design, SQL implementation and performance analysis"],
     ["Team", "MOURAD LILI (202453080020) and HAMSATE MOHAMED AMINE (202453080006)"],
     ["Major", "Computer Science and Technology"],
-    ["Submission date", "19 December 2026"],
+    ["Submission date", "20 December 2026"],
     ["Submission mode", "Electronic .docx by email to 202512491206@nuist.edu.cn; printed copy to the class monitor"],
     ["GitHub repository", "https://github.com/mouradi19/library-management-db"],
 ]
@@ -311,7 +311,7 @@ para(doc, "Nanjing University of Information Science & Technology", size=12,
      align=WD_ALIGN_PARAGRAPH.CENTER, space_after=2)
 para(doc, "Nanjing, Jiangsu, China", size=12,
      align=WD_ALIGN_PARAGRAPH.CENTER, space_after=30)
-para(doc, "19 December 2026", size=12,
+para(doc, "20 December 2026", size=12,
      align=WD_ALIGN_PARAGRAPH.CENTER, space_after=0)
 
 page_break(doc)

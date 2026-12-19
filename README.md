@@ -5,7 +5,7 @@ and a performance benchmark for a small library management system.
 
 **Team:** MOURAD LILI (202453080020) and HAMSATE MOHAMED AMINE (202453080006)
 **School:** School of Computer Science, Nanjing University of Information Science & Technology
-**Submission date:** 19 December 2026
+**Submission date:** 20 December 2026
 **Report:** `report/Course_Report_Library_Management_System.docx` (and `.pdf`)
 **Database dump:** `library_db_dump.sql` (MySQL 8.0.44, verified by restore)
 
